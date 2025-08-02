@@ -1,0 +1,30 @@
+<nav style="position: sticky;top: 0;z-index: 999;">
+  <div class="navbar-header pointer" (click)="loadMain()">
+    <img src="../assets/img/SciLogo.png" id="logo">
+    <div>
+      <h3>Science Alumni Club</h3>
+      <p>Maejo University</p>
+    </div>
+  </div>
+  <div class="container-bar">
+    <div class="nav navbar-nav">
+      <div [routerLink]="['home']" class="active">หน้าหลัก</div>
+      <div [routerLink]="['news']">ข่าวสาร</div>
+      <div [routerLink]="['notable-alumni']">ข้อมูลศิษย์เก่า</div>
+      <div [routerLink]="['reward']">ของรางวัล</div>
+      <div [routerLink]="['project']">บริจาคทุนการศึกษา</div>
+      <div [routerLink]="['person']">บุคลากร</div>
+      <div class="login" *ngIf="login == ''" (click)="displayLogin()">เข้าสู่ระบบ</div>
+      <div class="login" *ngIf="login != ''">Username
+        <ul
+          style="position: absolute;background-color: blueviolet;display: grid;grid-template-columns: minmax(160px, auto);">
+          <li [routerLink]="['profile']">โปรไฟล์</li>
+          <li [routerLink]="['list-donation']">รายการบริจาค</li>
+          <li (click)="logout()">Logout</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<div style="position: fixed;right: 50px;" id="mWigth"></div>
+<app-login (login)="editLogin($event)"></app-login>

@@ -1,0 +1,242 @@
+hr.orange{
+    border: 6px solid orange;
+    margin-top: 0em;
+    margin-bottom: 0em;
+    background-color: orange;
+}
+
+.card { 
+    width: auto; 
+    height: 2px; 
+    background: #0ffac7;
+    position: relative; 
+    overflow: hidden; 
+}
+.card::before { 
+    content: '';
+    position: absolute;
+    width: 100%; 
+    background-image: linear-gradient(to right, rgb(0, 0, 0,0) , rgb(211, 49, 170)); 
+    height: 100%;
+    animation: rotBGimg 2s linear infinite; 
+    transition: all .2s linear; 
+} 
+@keyframes rotBGimg { 
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+}
+.card::after { 
+    content:""; 
+    position: absolute; 
+    background: rgb(0, 0, 0,0); 
+    inset: 5px;
+}
+#footer {
+    background-color: #fc6f48;
+    color: #FBFFFF;
+    width: 100%;
+    position: relative;
+    bottom: 0;
+}
+#footer{
+    div{
+        color: #000;
+    }
+}
+.fa{
+    font-size:36px;
+    width: 64px;
+    color: orangered;
+    border-radius: 50%;
+    border: 2px solid #525252;padding: 10px;
+    background-color: white;
+    aspect-ratio : 1 / 1;
+    text-align: center;
+}
+a.fa{
+    text-decoration: none;
+}
+/*Font*/
+@media screen and (min-width: 280px) {
+    h1{
+    
+    }
+    h6{
+    
+    }
+    i{
+    
+    }
+    label{
+    
+    }
+    li{
+    
+    }
+    option{
+    
+    }
+    
+    button,input{
+    
+    }
+    
+    textarea{
+    
+    }
+}
+
+@media screen and (min-width: 360px) {
+    a,p,div,pre,span,td,th{
+        font-size: 8px;
+        color: green;
+    }
+    h1{
+    
+    }
+    h3{
+        font-size: 8px;
+    }
+    h6{
+    
+    }
+    i{
+    
+    }
+    label{
+    
+    }
+    li{
+    
+    }
+    option{
+    
+    }
+    
+    button,input{
+    
+    }
+    
+    textarea{
+    
+    }
+}
+
+@media screen and (min-width: 720px) {
+    h1{
+    
+    }
+    h6{
+    
+    }
+    i{
+    
+    }
+    label{
+    
+    }
+    li{
+    
+    }
+    option{
+    
+    }
+    
+    button,input{
+    
+    }
+    
+    textarea{
+    
+    }
+    .fa{
+        font-size:24px;
+        width: 54px;
+        color: orangered;border-radius: 50%;
+        border: 2px solid #525252;padding: 10px;
+        background-color: white;aspect-ratio : 1 / 1;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 1080px) {
+    a,p,div,pre,span,td,th{
+        font-size: 16px;
+        color: blue;
+    }
+    h1{
+    
+    }
+    h3{
+        font-size: 20px;
+    }
+    h6{
+    
+    }
+    i{
+    
+    }
+    label{
+    
+    }
+    li{
+    
+    }
+    option{
+    
+    }
+    
+    button,input{
+    
+    }
+    
+    textarea{
+    
+    }
+    .fa{
+        font-size:24px;
+        width: 54px;
+        color: orangered;border-radius: 50%;
+        border: 2px solid #525252;padding: 10px;
+        background-color: white;aspect-ratio : 1 / 1;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    a,p,div,pre,span,td,th{
+        font-size: 22px;
+        /*color: purple;*/
+        font-family: 'IBM Plex Sans Thai', sans-serif;
+    }
+    h1{
+    
+    }
+    h3{
+        font-size: 30px;
+    }
+    h6{
+    
+    }
+    i{
+    
+    }
+    label{
+    
+    }
+    li{
+    
+    }
+    option{
+    
+    }
+    
+    button,input{
+    
+    }
+    
+    textarea{
+    
+    }
+    
+}

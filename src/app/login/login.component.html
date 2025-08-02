@@ -1,0 +1,19 @@
+<div style="position: fixed;width: 100vw;height: 100vh;top: 0;left: 0;z-index: 999;display: block" id="login">
+    <div style="display: grid;justify-content: center;align-items: center;height: 100%;width: auto;">
+        <div style="border-radius: 20px;
+            border: solid;padding: 200px;background-color: snow;" id="box-login" >
+            <div>
+                <h2 (click)="displayLogin()">
+                    Welcome Back
+                </h2>
+            </div>
+            <div style="display: grid;gap: 25px;width: 20vw;">
+                <input type="text" placeholder="Username">
+                <input type="password" placeholder="Password">
+                <div style="display: flex;flex-wrap: wrap;gap: 6px;">
+                    <input type="submit" style="flex: 1;background-color: grey;" (click)="loadAdmin()" value="Login">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

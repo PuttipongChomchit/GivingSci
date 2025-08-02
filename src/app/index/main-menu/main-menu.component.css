@@ -1,0 +1,115 @@
+nav{
+    /*background-color: skyblue;*/
+    background-color: #FA620F;
+    height: 140px;
+    border: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    user-select: none;
+}
+nav .navbar-nav{
+    display: flex;
+    gap: 6px;
+    height: 100%;
+}
+.navbar-nav > div{
+    display: flex;
+    height: 100%;
+    padding: 8px;
+    justify-content: center;
+    align-items: center;
+}
+.nav>div:focus, .nav>div:hover {
+    background-color: #fa790f;
+    border-top: none;
+    border-bottom: #000 solid 10px;
+}
+.active{
+    color: #000;
+    background-color: #FA620F;
+    border-top: none;
+    border-bottom: #000 solid 10px;
+}
+.navbar-header{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: #FBFFFF;
+    padding-right: 10vw;
+}
+
+.container-bar{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    height: 140px;
+    background-color: #FA620F;
+}
+.container-bar ul{
+    display: flex;
+}
+
+a{
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/*Font*/
+@media screen and (min-width: 280px) {
+
+}
+
+@media screen and (min-width: 360px) {
+    #logo{
+        height: 80px;
+    }
+    .navbar-nav a,p,div,span,td,th{
+        font-size: 8px;
+    }
+}
+
+@media screen and (min-width: 720px) {
+    .navbar-nav a,p,div,span,td,th{
+        font-size: 9px;
+    }
+    .fa{
+        font-size:24px;
+        width: 54px;
+        color: orangered;border-radius: 50%;
+        border: 2px solid #525252;padding: 10px;
+        background-color: white;aspect-ratio : 1 / 1;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 1080px) {
+    #logo{
+        height: 140px;
+    }
+    .navbar-nav a,p,div,span,td,th{
+        font-size: 9px;
+    }
+    .fa{
+        font-size:24px;
+        width: 54px;
+        color: orangered;border-radius: 50%;
+        border: 2px solid #525252;padding: 10px;
+        background-color: white;aspect-ratio : 1 / 1;
+        text-align: center;
+    }
+    
+}
+
+@media screen and (min-width: 1920px) {
+    #logo{
+        height: 140px;
+    }
+    .navbar-nav a,p,div,span,td,th{
+        font-size: 20px;
+    }
+    a,p,div,pre,span,td,th{
+        font-size: 22px;
+        color: purple;
+        font-family: 'IBM Plex Sans Thai', sans-serif;
+    }
+}

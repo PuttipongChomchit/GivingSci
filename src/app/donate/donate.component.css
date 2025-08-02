@@ -1,0 +1,9 @@
+.col2 > div{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-left: 22px;
+    padding-right: 22px;
+}
+#frm input[type="radio"]{
+    margin-top: 8px;
+}

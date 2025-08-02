@@ -1,0 +1,11 @@
+input[type="text"],[type="password"]{
+    /*border: solid;*/
+    border: none;
+    border-bottom: solid;
+    /*border-radius: 8px;*/
+    outline: none;
+}
+input[type="submit"],[type="button"]{
+    /*border: solid;*/
+    border-radius: 8px;
+}

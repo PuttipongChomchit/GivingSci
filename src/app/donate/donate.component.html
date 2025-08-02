@@ -1,0 +1,78 @@
+<div style="text-align: center;">
+	<h1>แบบฟอร์มแสดงความจำนงร่วมบริจาคทุนการศึกษา คณะวิทยาศาสตร์ มหาวิทยาลัยแม่โจ้</h1>
+</div>
+<form action="AddDonationServlet" name="frm" method="post" id="frm" enctype="multipart/form-data">
+<div style="display: grid;justify-content: center;place-items: center;">
+    <div style="display: grid;grid-template-columns: 1fr 1fr;gap: 8px;width: 70vw;" class="col2">
+        <div>
+            <label><strong>อีเมล</strong></label>
+            <input type="email" name="donator_email">
+        </div>
+        <div>
+            <label><strong>ชื่อ-นามสกุล</strong></label>
+            <input type="text" name="donatorName">
+        </div>
+        <div>
+            <label><strong>หมายเลขโทรศัพท์</strong></label>
+            <input type="text" name="donator_mobileNo">
+        </div>
+        <div>
+            <label><strong>ที่อยู่ใบเสร็จ</strong></label>
+            <input type="text" name="donator_address">
+        </div>
+        <div>
+            <label><strong>ออกใบเสร็จในนาม <br>(ชื่อบุคคล/ชื่อบริษัท)</strong></label>
+            <input type="text" name="donation_name" value="">
+        </div>
+        <div>
+            <label><strong>เลขที่บัตรประชาชน <br>/เลขที่ผู้เสียภาษี</strong></label>
+            <input type="text" name="taxpayerNo" value="">
+        </div>
+        <div>
+            <label><strong>ที่อยู่ในการจัดส่งใบเสร็จ</strong></label>
+            <div style="display: grid;grid-template-columns: 10% 90%;place-items: start;">
+                <input type="radio" checked name="address_donation" value="รับเองที่ สำนักงานคณบดี คณะวิทยาศาสตร์" id="ad1">
+                <label for="ad1">รับเองที่ สำนักงานคณบดี คณะวิทยาศาสตร์</label>
+                
+                <input type="radio" name="address_donation" value="ส่งไปรษณีย์ตามที่อยู่ในใบเสร็จ" id="ad2">
+                <label for="ad2">ส่งไปรษณีย์ตามที่อยู่ในใบเสร็จ</label>
+                
+                <input type="radio" name="address_donation" value="other" id="ad3">
+                <label for="ad3">Other :<input type="text" name="address_other" disabled></label>
+            </div>
+        </div>
+        <div>
+            <label><strong>วัตถุประสงค์การโอนเงิน</strong></label>
+            <div style="display: grid;grid-template-columns: 10% 90%;place-items: start;">
+                <input type="radio" checked name="donation_objective" value="ทุนการศึกษาสำหรับนักศึกษา" id="do1">
+                <label for="do1">ทุนการศึกษาสำหรับนักศึกษา</label>
+                <input type="radio" name="donation_objective" value="ทุนเพื่อทำกิจกรรมของนักศึกษา" id="do2">
+                <label for="do2">ทุนเพื่อทำกิจกรรมของนักศึกษา</label>
+                <input type="radio" name="donation_objective" value="ตามที่คณะวิทยาศาสตร์เห็นสมควร" id="do3">
+                <label for="do3">ตามที่คณะวิทยาศาสตร์เห็นสมควร</label>
+            </div>
+        </div>
+        <div>
+            <label><strong>จำนวนเงิน</strong></label>
+            <input type="text" name="amount" value="">
+        </div>
+        <div>
+            <label>หลักฐานการโอนเงิน</label>
+            <input type="file" name="donationIMG" onChange="showIMG()" id="inputIMG">   
+        </div>
+    </div>
+    <div>
+        <div></div>
+        <div>
+            <div>
+                <input type="checkbox" id="myCheckbox">
+                <label><strong>ไม่เปิดเผยข้อมูลส่วนตัว</strong></label>
+            </div>
+        </div>
+        <div>
+            <input type="hidden" name="show_donation" value="false" id="show_donation">
+            <input type="submit" value="ส่งหลักฐานการโอนเงิน">&nbsp;<input type="button" value="ยกเลิก">
+        </div>
+    </div>
+</div>
+</form>
